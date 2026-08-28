@@ -1,4 +1,4 @@
-# VeriGraph
+# VeriGraph - (research prototype under active development)
 
 **A trainable multi-agent system for evidence-grounded claim investigation.**
 
