@@ -1,7 +1,8 @@
-# VeriGraph - (research prototype under active development)
+# VeriGraph 
 
 **A trainable multi-agent system for evidence-grounded claim investigation.**
 
+Status: Research prototype is under active development.
 VeriGraph decomposes a complex claim, retrieves a local evidence corpus, reranks passages with a PyTorch cross-encoder, lets advocate and skeptic agents construct competing evidence graphs, and uses a judge to return a calibrated verdict with citations or abstain.
 
 This is designed as a graduate-level NLP/agentic-AI portfolio project: the agent topology is explicit, the neural component is trainable, every verdict is auditable, and the evaluation compares deliberation against retrieval-only and single-agent baselines.
