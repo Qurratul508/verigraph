@@ -1,0 +1,15 @@
+seed: 7
+retrieval:
+  top_k: 5
+  lexical_weight: 0.65
+  neural_weight: 0.35
+deliberation:
+  agents: [advocate, skeptic]
+  max_rounds: 1
+judge:
+  abstain_threshold: 0.58
+  temperature: 1.25
+evaluation:
+  baselines: [retrieval_only, single_agent, debate]
+  metrics: [accuracy, macro_f1, citation_recall, brier_score, coverage]
+
